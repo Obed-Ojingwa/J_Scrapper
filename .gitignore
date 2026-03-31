@@ -1,0 +1,28 @@
+# Secrets
+linkedin_cookies.json
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Output
+output/
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+config.bat
+node_modules
