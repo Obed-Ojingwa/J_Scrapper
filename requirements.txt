@@ -1,0 +1,43 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# requirements.txt — Job Scraper System
+# Install with: pip install -r requirements.txt
+# Then run:     playwright install chromium
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Core browser automation
+playwright>=1.44.0
+
+# Excel export
+openpyxl>=3.1.2
+
+# Environment variable management (for .env file support)
+python-dotenv>=1.0.1
+
+# ─── Optional / Future Integration ───────────────────────────────────────────
+
+# Telegram bot alerts (enable in config.py)
+# python-telegram-bot>=21.0
+
+# Email sending (stdlib smtplib is used; no extra dep needed)
+# (uncomment if you want a higher-level email library)
+# sendgrid>=6.11.0
+
+# SQLite — built into Python stdlib; no extra install needed.
+
+# PostgreSQL support (enable in config.py)
+# psycopg2-binary>=2.9.9
+# asyncpg>=0.29.0
+
+# Proxy rotation services (examples — choose one)
+# brightdata-sdk
+# smartproxy
+
+# Advanced anti-detection (if Playwright stealth is needed)
+# playwright-stealth>=1.0.6
+
+# Scheduling (alternative to --interval flag)
+# schedule>=1.2.2
+# apscheduler>=3.10.4
+
+# Scrapy (for large-scale migration; see SCALING.md)
+# scrapy>=2.11.2
